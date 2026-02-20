@@ -45,7 +45,7 @@ struct ContentView: View {
                 HStack {
                     Text(device.name)
                     Spacer()
-                    Button("Connect") {
+                    Button("Connect to Device") {
                         bluetoothManager.connect(device)
                     }
                 }
